@@ -1,0 +1,181 @@
+.focus-page {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #f0edff 0%, #fff 60%);
+  padding: 0 0 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.focus-header {
+  text-align: center;
+  padding: 48px 24px 24px;
+}
+
+.focus-header h1 {
+  font-family: 'Nunito', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin: 0 0 6px;
+}
+
+.focus-header p {
+  color: #888;
+  font-size: 15px;
+  margin: 0;
+}
+
+.timer-section {
+  padding: 12px 0 24px;
+}
+
+.timer-ring-container {
+  position: relative;
+  width: 240px;
+  height: 240px;
+}
+
+.timer-svg {
+  width: 240px;
+  height: 240px;
+  transform: rotate(-90deg);
+}
+
+.ring-bg {
+  fill: none;
+  stroke: #e8e4ff;
+  stroke-width: 10;
+}
+
+.ring-progress {
+  fill: none;
+  stroke-width: 10;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s linear, stroke 0.3s;
+}
+
+.timer-display {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.timer-time {
+  display: block;
+  font-family: 'Nunito', sans-serif;
+  font-size: 52px;
+  font-weight: 900;
+  color: #1a1a2e;
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+.timer-label {
+  display: block;
+  font-size: 13px;
+  color: #888;
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+.timer-controls {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  padding: 0 24px 32px;
+}
+
+.ctrl-btn {
+  padding: 14px 32px;
+  border-radius: 50px;
+  border: none;
+  font-family: 'Nunito', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.reset-btn {
+  background: #f0edff;
+  color: #6c63ff;
+  flex: 1;
+}
+
+.reset-btn:hover {
+  background: #e0dbff;
+}
+
+.main-btn {
+  flex: 2;
+  background: #6c63ff;
+  color: white;
+  box-shadow: 0 8px 24px rgba(108, 99, 255, 0.35);
+}
+
+.main-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(108, 99, 255, 0.45);
+}
+
+.main-btn.pause {
+  background: #ff6584;
+  box-shadow: 0 8px 24px rgba(255, 101, 132, 0.35);
+}
+
+.sessions-section {
+  width: 100%;
+  max-width: 380px;
+  padding: 0 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sessions-card {
+  background: white;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.07);
+}
+
+.sessions-count {
+  font-family: 'Nunito', sans-serif;
+  font-size: 42px;
+  font-weight: 900;
+  color: #6c63ff;
+  line-height: 1;
+}
+
+.sessions-label {
+  font-size: 13px;
+  color: #888;
+  margin-top: 4px;
+  font-weight: 600;
+}
+
+.sessions-tip {
+  background: #fff9e6;
+  border-radius: 16px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sessions-tip span {
+  font-size: 20px;
+}
+
+.sessions-tip p {
+  margin: 0;
+  font-size: 13px;
+  color: #a07c00;
+  font-weight: 600;
+}
